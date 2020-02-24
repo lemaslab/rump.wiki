@@ -4,4 +4,4 @@ Welcome to the UMPIRE wiki!
 
 [Setup your projects with UMPIRE](https://github.com/GalaxyDream/UMPIRE/wiki/2.-Setup-projects-with-UMPIRE)
 
-[Developers: contribute to UMPIRE](https://github.com/GalaxyDream/UMPIRE/wiki/3.-Developers:-Contribute-to-bionitio)
+[Developers: contribute to UMPIRE](https://github.com/GalaxyDream/UMPIRE/wiki/3.-Developers:-Contribute-to-IMPIRE)
