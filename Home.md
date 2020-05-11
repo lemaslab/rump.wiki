@@ -8,4 +8,4 @@
 
 Setup your projects with RUMP using Amazon Web Service
 
-[Developers: contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/5.-Developers:-Contribute-to-RUMP)
+[Developers: contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/7.-Developers:-Contribute-to-RUMP)
