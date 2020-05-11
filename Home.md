@@ -8,4 +8,6 @@
 
 Setup your projects with RUMP using Amazon Web Service
 
+[Executing time estimation](https://github.com/lemaslab/RUMP/wiki/5.-Execution-time-estimation)
+
 [Developers: contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/7.-Developers:-Contribute-to-RUMP)
