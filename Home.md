@@ -6,8 +6,8 @@
 
 [Setup your projects with RUMP using HiPerGator](https://github.com/lemaslab/RUMP/wiki/4.-Setup-projects-with-RUMP-using-HiPerGator)
 
-[Setup your projects with RUMP using Amazon Web Service](https://github.com/lemaslab/RUMP/wiki/6.-Setup-projects-with-RUMP-using-AWS-EC2)
+[Setup your projects with RUMP using Amazon Web Service](https://github.com/lemaslab/RUMP/wiki/5.-Setup-projects-with-RUMP-using-AWS-EC2)
 
-[Executing time estimation](https://github.com/lemaslab/RUMP/wiki/5.-Execution-time-estimation)
+[Executing time estimation](https://github.com/lemaslab/RUMP/wiki/6.-Execution-time-estimation)
 
 [Developers: contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/7.-Developers:-Contribute-to-RUMP)
