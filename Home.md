@@ -11,3 +11,5 @@
 [Executing time estimation](https://github.com/lemaslab/RUMP/wiki/6.-Execution-time-estimation)
 
 [Developers: contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/7.-Developers:-Contribute-to-RUMP)
+
+[Data processing parameters modification](https://github.com/lemaslab/RUMP/wiki/8.-Data-processing-parameters-modification)
