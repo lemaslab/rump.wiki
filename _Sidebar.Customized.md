@@ -16,7 +16,7 @@ RUMP Tutorial
 -   [Data collection/generation](https://github.com/lemaslab/RUMP/wiki/Data-collection-generation)
 -   [MODIS data quality control](https://github.com/lemaslab/RUMP/wiki/MODIS-data-quality-control)
 -   [MSconvert data format conversion](https://github.com/lemaslab/RUMP/wiki/MSconvert-data-format-conversion)
--   MZmine data processing
+-   [Data processing](https://github.com/lemaslab/RUMP/wiki/Data-processing)
 -   Statistical analysis
 -   Unidentified metabolites search
 -   Pathway analysis
