@@ -10,7 +10,7 @@ RUMP Tutorial
 -   [Setup your projects with RUMP using HiPerGator](https://github.com/lemaslab/RUMP/wiki/4.-Setup-projects-with-RUMP-using-HiPerGator)
 -   [Setup your projects with RUMP using Amazon Web Service](https://github.com/lemaslab/RUMP/wiki/5.-Setup-projects-with-RUMP-using-AWS-EC2)
 -   [Executing time estimation](https://github.com/lemaslab/RUMP/wiki/6.-Execution-time-estimation)
--   Data processing parameters modification
+-   [Data processing parameters modification](https://github.com/lemaslab/RUMP/wiki/8.-Data-processing-parameters-modification)
 
 **Components**
 -   MODIS data quality control
