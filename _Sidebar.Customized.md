@@ -4,7 +4,7 @@ RUMP Tutorial
 **Home**
 
 **Usage**
--   Setup your computer
+-   [Setup your computer](https://github.com/lemaslab/RUMP/wiki/1.-Setup-your-computer)
 -   Installing
 -   Setup your projects with RUMP using local machine
 -   Setup your projects with RUMP using HiPerGator
