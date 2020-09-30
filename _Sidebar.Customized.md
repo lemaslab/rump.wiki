@@ -1,7 +1,7 @@
 RUMP Tutorial
 ---
 
-**Home**
+[**Home**](https://github.com/lemaslab/RUMP/wiki)
 
 **Usage**
 -   [Setup your computer](https://github.com/lemaslab/RUMP/wiki/1.-Setup-your-computer)
