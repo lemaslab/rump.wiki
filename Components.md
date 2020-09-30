@@ -1,0 +1,1 @@
+Details of each element in the pipeline
