@@ -22,4 +22,4 @@ RUMP Tutorial
 -   MultiQC report
 
 **Developers**
--   Contribute to RUMP
+-   [Contribute to RUMP](https://github.com/lemaslab/RUMP/wiki/7.-Developers:-Contribute-to-RUMP)
