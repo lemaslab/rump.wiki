@@ -1,4 +1,4 @@
-Customized sidebar
+RUMP Tutorial
 
 Usage
 Components
