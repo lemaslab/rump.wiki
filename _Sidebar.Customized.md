@@ -17,7 +17,7 @@ RUMP Tutorial
 -   [MODIS data quality control](https://github.com/lemaslab/RUMP/wiki/MODIS-data-quality-control)
 -   [MSconvert data format conversion](https://github.com/lemaslab/RUMP/wiki/MSconvert-data-format-conversion)
 -   [Data processing](https://github.com/lemaslab/RUMP/wiki/Data-processing)
--   Statistical analysis
+-   [Statistical analysis](https://github.com/lemaslab/RUMP/wiki/Statistical-analysis)
 -   Unidentified metabolites search
 -   Pathway analysis
 -   MultiQC report
