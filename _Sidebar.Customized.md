@@ -13,6 +13,7 @@ RUMP Tutorial
 -   [Data processing parameters modification](https://github.com/lemaslab/RUMP/wiki/8.-Data-processing-parameters-modification)
 
 **Components**
+-   Data collection/generation
 -   MODIS data quality control
 -   MSconvert data format conversion
 -   MZmine data processing
