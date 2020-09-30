@@ -1,6 +1,25 @@
 RUMP Tutorial
 ---
 
+**Home**
+
 **Usage**
+-   Setup your computer
+-   Installing
+-   Setup your projects with RUMP using local machine
+-   Setup your projects with RUMP using HiPerGator
+-   Setup your projects with RUMP using Amazon Web Service
+-   Executing time estimation
+-   Data processing parameters modification
 
 **Components**
+-   MODIS data quality control
+-   MSconvert data format conversion
+-   MZmine data processing
+-   Statistical analysis
+-   Unidentified metabolites search
+-   Pathway analysis
+-   MultiQC report
+
+**Developers**
+-   Contribute to RUMP
