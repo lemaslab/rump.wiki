@@ -18,7 +18,7 @@ RUMP Tutorial
 -   [MSconvert data format conversion](https://github.com/lemaslab/RUMP/wiki/MSconvert-data-format-conversion)
 -   [Data processing](https://github.com/lemaslab/RUMP/wiki/Data-processing)
 -   [Statistical analysis](https://github.com/lemaslab/RUMP/wiki/Statistical-analysis)
--   Unidentified metabolites search
+-   [Unidentified metabolites search](https://github.com/lemaslab/RUMP/wiki/Unidentified-metabolites-search)
 -   Pathway analysis
 -   MultiQC report
 
