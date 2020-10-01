@@ -15,7 +15,7 @@ RUMP Tutorial
 **Components**
 -   [Data collection/generation](https://github.com/lemaslab/RUMP/wiki/Data-collection-and-generation)
 -   [MODIS data quality control](https://github.com/lemaslab/RUMP/wiki/MODIS-data-quality-control)
--   [MSconvert data format conversion](https://github.com/lemaslab/RUMP/wiki/MSconvert-data-format-conversion)
+-   [Data format conversion](https://github.com/lemaslab/RUMP/wiki/Data-format-conversion)
 -   [Data processing](https://github.com/lemaslab/RUMP/wiki/Data-processing)
 -   [Statistical analysis](https://github.com/lemaslab/RUMP/wiki/Statistical-analysis)
 -   [Unidentified metabolites search](https://github.com/lemaslab/RUMP/wiki/Unidentified-metabolites-search)
