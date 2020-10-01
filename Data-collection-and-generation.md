@@ -2,7 +2,9 @@
 
 ### a, b and c: Data collection and generation.
 
-a. If using secondary metabolomics data, data can be downloaded from public repository such as [Metabolights](https://www.ebi.ac.uk/metabolights/) and [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)
+a. If using secondary metabolomics data, data can be downloaded from public repository
+-   [Metabolights](https://www.ebi.ac.uk/metabolights/)
+-   [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)
 
 b. Sample collection and handling.
 
