@@ -1,3 +1,9 @@
 ![workflow](https://user-images.githubusercontent.com/16085076/94732703-98b34400-0334-11eb-848c-d097ac6c8813.png)
 
 ### Data collection and generation are step "a", "b" and "c" in above figure.
+
+a. If using secondary metabolomics data, data can be downloaded from public repository such as [Metabolights](https://www.ebi.ac.uk/metabolights/) and [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)
+
+b. Sample collection and handling.
+
+c. Sample pre-processing using instrument such as mass spectromatry (MS) or nuclear magnetic resonance (NMR)
