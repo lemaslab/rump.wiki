@@ -2,4 +2,8 @@
 
 ### d, f: Data format conversion
 
-[MSconvert](http://proteowizard.sourceforge.net/tools.shtml) is used for data file format conversion.
+[MSconvert](http://proteowizard.sourceforge.net/tools.shtml) is used for data file format conversion. Some commonly used metabolomics data formats are:
+-   NetCDF
+-   mzData
+-   mzXML
+-   RAW
