@@ -19,7 +19,7 @@ RUMP Tutorial
 -   [Data processing](https://github.com/lemaslab/RUMP/wiki/Data-processing)
 -   [Statistical analysis](https://github.com/lemaslab/RUMP/wiki/Statistical-analysis)
 -   [Unidentified metabolites search](https://github.com/lemaslab/RUMP/wiki/Unidentified-metabolites-search)
--   Pathway analysis
+-   [Pathway analysis](https://github.com/lemaslab/RUMP/wiki/Pathway-analysis)
 -   MultiQC report
 
 **Developers**
